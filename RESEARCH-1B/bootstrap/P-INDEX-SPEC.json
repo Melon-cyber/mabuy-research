@@ -1,0 +1,157 @@
+{
+ "B": 99999,
+ "block_len_weeks": 4,
+ "layout": "uint16 little-endian; for draw in range(B): for block in range(ceil(W/4)): randrange(W)",
+ "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+ "generated_utc": "2026-12-10T13:17:53Z",
+ "generator_sha256": "f76f73a70408dbba353eed16c88185650a6fee82abf733a1dc51d3b1dd43c483",
+ "control_regeneration": {
+  "H": {
+   "seed": 502,
+   "W": 96,
+   "frozen_sha256": "c68916c12cd568989acd75e0df23d2c2076f1019dc043ae40d41b8973163b1c5",
+   "regenerated_sha256": "c68916c12cd568989acd75e0df23d2c2076f1019dc043ae40d41b8973163b1c5",
+   "match": true
+  },
+  "V": {
+   "seed": 501,
+   "W": 53,
+   "frozen_sha256": "8dbc4aee46e069b00be78333ed2bab209337c50cea400258485106c6d261415e",
+   "regenerated_sha256": "8dbc4aee46e069b00be78333ed2bab209337c50cea400258485106c6d261415e",
+   "match": true
+  }
+ },
+ "diagnostic_block_lengths": {
+  "1": {
+   "seed": 5031
+  },
+  "8": {
+   "seed": 5038
+  },
+  "note": "same layout with L in place of 4: ceil(W/L) randrange(W) calls per draw"
+ },
+ "periods": {
+  "P": {
+   "interval_utc": [
+    "2026-11-01T00:00:00Z",
+    "2027-05-01T00:00:00Z"
+   ],
+   "W": 27,
+   "blocks_per_draw": 7,
+   "bytes": 1399986,
+   "file": "P-index.bin",
+   "seed": 503,
+   "sha256": "17e7a03c8397b3ae4a25bd29e4a1284d2c37f666bee24ecf094e0e7fd83116bd",
+   "weeks": [
+    [
+     2026,
+     44
+    ],
+    [
+     2026,
+     45
+    ],
+    [
+     2026,
+     46
+    ],
+    [
+     2026,
+     47
+    ],
+    [
+     2026,
+     48
+    ],
+    [
+     2026,
+     49
+    ],
+    [
+     2026,
+     50
+    ],
+    [
+     2026,
+     51
+    ],
+    [
+     2026,
+     52
+    ],
+    [
+     2026,
+     53
+    ],
+    [
+     2027,
+     1
+    ],
+    [
+     2027,
+     2
+    ],
+    [
+     2027,
+     3
+    ],
+    [
+     2027,
+     4
+    ],
+    [
+     2027,
+     5
+    ],
+    [
+     2027,
+     6
+    ],
+    [
+     2027,
+     7
+    ],
+    [
+     2027,
+     8
+    ],
+    [
+     2027,
+     9
+    ],
+    [
+     2027,
+     10
+    ],
+    [
+     2027,
+     11
+    ],
+    [
+     2027,
+     12
+    ],
+    [
+     2027,
+     13
+    ],
+    [
+     2027,
+     14
+    ],
+    [
+     2027,
+     15
+    ],
+    [
+     2027,
+     16
+    ],
+    [
+     2027,
+     17
+    ]
+   ]
+  }
+ }
+}

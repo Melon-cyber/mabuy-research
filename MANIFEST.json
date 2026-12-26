@@ -1,0 +1,163 @@
+{
+ "note": "original_sha256 is the digest of the project's own file; public_sha256 is the digest of the copy in this repository. They are equal for exact copies.",
+ "files": [
+  {
+   "path": "RESEARCH-1/CATALOGUE.csv",
+   "copy": "exact",
+   "original_sha256": "427490f2978da43f9b472521ec7dd809b45b9f2dfc209793abf06efbf8062a1c",
+   "public_sha256": "427490f2978da43f9b472521ec7dd809b45b9f2dfc209793abf06efbf8062a1c"
+  },
+  {
+   "path": "RESEARCH-1/DISPOSITION-ASTRA.md",
+   "copy": "exact",
+   "original_sha256": "d73289a10368b930efef1f75bee57b2f1a1292f48777ca421bc85e6cf0a503b7",
+   "public_sha256": "d73289a10368b930efef1f75bee57b2f1a1292f48777ca421bc85e6cf0a503b7"
+  },
+  {
+   "path": "RESEARCH-1/DISPOSITION-SOL-1A.md",
+   "copy": "exact",
+   "original_sha256": "f4d4bee89d5fac7203ee56d46b89235e689027345602dabf89488175cd9df883",
+   "public_sha256": "f4d4bee89d5fac7203ee56d46b89235e689027345602dabf89488175cd9df883"
+  },
+  {
+   "path": "RESEARCH-1/DISPOSITION-SOL-S0.md",
+   "copy": "exact",
+   "original_sha256": "1a9333ac9372fd66b466d01d56a3abf84af6998813bc3e8759ad680bf7f321c7",
+   "public_sha256": "1a9333ac9372fd66b466d01d56a3abf84af6998813bc3e8759ad680bf7f321c7"
+  },
+  {
+   "path": "RESEARCH-1/EXPOSURE.md",
+   "copy": "exact",
+   "original_sha256": "5140f2d6afc842237d73c88d00d006c861dd7580e990b7308b94b855434fa950",
+   "public_sha256": "5140f2d6afc842237d73c88d00d006c861dd7580e990b7308b94b855434fa950"
+  },
+  {
+   "path": "RESEARCH-1/PROTOCOL.FREEZE.json",
+   "copy": "exact",
+   "original_sha256": "747177b407f5623a610f75921386354d6dd06feabc577d9480bf628cba465e37",
+   "public_sha256": "747177b407f5623a610f75921386354d6dd06feabc577d9480bf628cba465e37"
+  },
+  {
+   "path": "RESEARCH-1/PROTOCOL.md",
+   "copy": "exact",
+   "original_sha256": "b08aae782f69cee6390c4c6f2b5cf7447ee6a46196334eedb4eccc3c60d4a4bc",
+   "public_sha256": "b08aae782f69cee6390c4c6f2b5cf7447ee6a46196334eedb4eccc3c60d4a4bc"
+  },
+  {
+   "path": "RESEARCH-1/RESEARCH-1A-AMENDMENT-1.md",
+   "copy": "exact",
+   "original_sha256": "2249c5451cea8ae1738e109fe031bbeadbdfd4ae28633a536b09b6f4b9192f30",
+   "public_sha256": "2249c5451cea8ae1738e109fe031bbeadbdfd4ae28633a536b09b6f4b9192f30"
+  },
+  {
+   "path": "RESEARCH-1/RESEARCH-1A.FREEZE.json",
+   "copy": "changed",
+   "original_sha256": "de06a96af416f756951bab5fc87a88af34cd4f0580f9403b0e37b1a860b1d931",
+   "public_sha256": "e22831b5f5e33ddd21406a5aed90edeeb1bbc84ddb68d3d793cf5f52bb8029fc",
+   "changes": [
+    "local folder prefix removed from a0_bindings.s3a3_seal.file"
+   ]
+  },
+  {
+   "path": "RESEARCH-1/RESEARCH-1A.md",
+   "copy": "exact",
+   "original_sha256": "4d1424abe9274d33bc1cf16f55dcabe796a1e237c3461b81ac1bec60ce92fce2",
+   "public_sha256": "4d1424abe9274d33bc1cf16f55dcabe796a1e237c3461b81ac1bec60ce92fce2"
+  },
+  {
+   "path": "RESEARCH-1/S1-RECEIPT-ADDENDUM-1.md",
+   "copy": "exact",
+   "original_sha256": "049f301a17f06f48e60141edb384e7714c787a438c3f671a9272681d2c994d8c",
+   "public_sha256": "049f301a17f06f48e60141edb384e7714c787a438c3f671a9272681d2c994d8c"
+  },
+  {
+   "path": "RESEARCH-1/S1-RECEIPT.md",
+   "copy": "changed",
+   "original_sha256": "b5555195e459bd4413608c1d13d48ed253784ff7c2348fb55192dfd58e613c67",
+   "public_sha256": "49156f9b402f1fb39e0d10a1d31d5dc24e4c848b12cb19661c9a16dc5501c64f",
+   "changes": [
+    "cloud storage path and file id of the off-machine copy removed"
+   ]
+  },
+  {
+   "path": "RESEARCH-1/S5-REPORT-1A-ADDENDUM-1.md",
+   "copy": "changed",
+   "original_sha256": "ffe79c2ebb952415849908e8e276ef7f9b36099a4919d1a28bfb39b892d85a3f",
+   "public_sha256": "3b31930b2e24de7eb7499bfdc521068061494e9e7814231ba000729528e90e66",
+   "changes": [
+    "numbers of compared fields and paths on H removed",
+    "week index of two H paths removed",
+    "local folder prefix removed from the job log path"
+   ]
+  },
+  {
+   "path": "RESEARCH-1/S5-REPORT-1A.md",
+   "copy": "exact",
+   "original_sha256": "bf23c00dc4de554f132c5b9d5f5d0c2b58a93b36d1bbce426bca4c78132f8437",
+   "public_sha256": "bf23c00dc4de554f132c5b9d5f5d0c2b58a93b36d1bbce426bca4c78132f8437"
+  },
+  {
+   "path": "RESEARCH-1/SOURCE-SPEC.md",
+   "copy": "exact",
+   "original_sha256": "0785af5545426383957649eeaedddf3b7d224f3ad9dc980e57a9562469009f1c",
+   "public_sha256": "0785af5545426383957649eeaedddf3b7d224f3ad9dc980e57a9562469009f1c"
+  },
+  {
+   "path": "RESEARCH-1/bootstrap/INDEX-SPEC.json",
+   "copy": "exact",
+   "original_sha256": "970495e25ed36a4c6baf84a2fcb7270fca5bb82beb3181df05bb5b420ead28b0",
+   "public_sha256": "970495e25ed36a4c6baf84a2fcb7270fca5bb82beb3181df05bb5b420ead28b0"
+  },
+  {
+   "path": "RESEARCH-1/tools/make_catalogue.py",
+   "copy": "exact",
+   "original_sha256": "ff4941ad2bf1a57acd60bedfa3b686d6b0ef24bee2d045acac11f5f292b04abd",
+   "public_sha256": "ff4941ad2bf1a57acd60bedfa3b686d6b0ef24bee2d045acac11f5f292b04abd"
+  },
+  {
+   "path": "RESEARCH-1B/RESEARCH-1B.FREEZE.json",
+   "copy": "changed",
+   "original_sha256": "ec31cba115c87e6d12873fe0acda43385e162d1c03efaedb52bc21cc1da52fd9",
+   "public_sha256": "1f88016ffab0943c6a95dc3425094568c7a2e948fdcf29a8c044fb8449e708c8",
+   "changes": [
+    "part of a private chat message removed from ceo.freeze"
+   ]
+  },
+  {
+   "path": "RESEARCH-1B/RESEARCH-1B.md",
+   "copy": "exact",
+   "original_sha256": "9f944b270872dd6f457717e80a0d73a7a53062d723bf6b6efcb8ac2edc7b1ea2",
+   "public_sha256": "9f944b270872dd6f457717e80a0d73a7a53062d723bf6b6efcb8ac2edc7b1ea2"
+  },
+  {
+   "path": "RESEARCH-1B/bootstrap/P-INDEX-SPEC.json",
+   "copy": "exact",
+   "original_sha256": "39c093f69d7f49687f78bab55b8b0ebc8254bf30e8755131968235d8748fe1a1",
+   "public_sha256": "39c093f69d7f49687f78bab55b8b0ebc8254bf30e8755131968235d8748fe1a1"
+  },
+  {
+   "path": "RESEARCH-1B/calibration/CALIBRATION-P-W27.json",
+   "copy": "exact",
+   "original_sha256": "952de4bc41f4daedab083771bb684b478b87c5bb8850c1cf5dabae195783a83b",
+   "public_sha256": "952de4bc41f4daedab083771bb684b478b87c5bb8850c1cf5dabae195783a83b"
+  },
+  {
+   "path": "RESEARCH-1B/calibration/CALIBRATION-P-W27.md",
+   "copy": "exact",
+   "original_sha256": "52649723a31d0c1afaa24da5a857a57916e3ab1ebf062f6c912777c94412df95",
+   "public_sha256": "52649723a31d0c1afaa24da5a857a57916e3ab1ebf062f6c912777c94412df95"
+  },
+  {
+   "path": "RESEARCH-1B/calibration/calibrate_p_w27.py",
+   "copy": "exact",
+   "original_sha256": "5d236bc23744f8fc2aebf44de7274fe09198bf1a591dc2e7a7140f3dce5d25d6",
+   "public_sha256": "5d236bc23744f8fc2aebf44de7274fe09198bf1a591dc2e7a7140f3dce5d25d6"
+  },
+  {
+   "path": "RESEARCH-1B/tools/make_p_index.py",
+   "copy": "exact",
+   "original_sha256": "b4c64a8d6d2e9d4dfd895c0d6ccb654604cd9a268775776d98a4a81be2b7f0af",
+   "public_sha256": "b4c64a8d6d2e9d4dfd895c0d6ccb654604cd9a268775776d98a4a81be2b7f0af"
+  }
+ ]
+}

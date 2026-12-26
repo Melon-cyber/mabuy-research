@@ -1,0 +1,64 @@
+{
+  "schema": "mabuy.research.freeze.v1",
+  "study": "RESEARCH-1",
+  "frozen_utc": "2026-11-21T15:21:13Z",
+  "frozen_by": "OPUS1",
+  "approved_by": "CEO in chat 2026-11-21: \"Да, замораживай\" (rev5 digest and S0 attachments); earlier \"Утверждаю rev4\" (rev4 950582a7…); F3 decision \"Оставить F3\"",
+  "protocol": {
+    "file": "PROTOCOL.md",
+    "revision": "rev5",
+    "sha256": "3c0d3a91e6690ce03669231196513e3417ab2387d3d1f5d5e64491e72da86624",
+    "size_bytes": 30342
+  },
+  "s0_attachments": {
+    "CATALOGUE.csv": {
+      "sha256": "427490f2978da43f9b472521ec7dd809b45b9f2dfc209793abf06efbf8062a1c",
+      "size_bytes": 36624
+    },
+    "tools/make_catalogue.py": {
+      "sha256": "ff4941ad2bf1a57acd60bedfa3b686d6b0ef24bee2d045acac11f5f292b04abd",
+      "size_bytes": 2609
+    },
+    "SOURCE-SPEC.md": {
+      "sha256": "0785af5545426383957649eeaedddf3b7d224f3ad9dc980e57a9562469009f1c",
+      "size_bytes": 12910
+    },
+    "EXPOSURE.md": {
+      "sha256": "5140f2d6afc842237d73c88d00d006c861dd7580e990b7308b94b855434fa950",
+      "size_bytes": 6987
+    }
+  },
+  "reviewed_digests": {
+    "draft1": "6cab03aff661a37386948613a7b2b66a70fd481c77d57750ae949ff114b7c811",
+    "rev2": "14cf6658132d2be19bff361817b281e8d3610ee898df6ddbff9ed2407704d2cd",
+    "rev3": "c7978e726ce7b54be0e2caae0b7029434d7a7f87472425a05741e16c44fdd7ac",
+    "rev4_ceo_approved": "950582a7ab7501e982483c5125848c349f3a227c3c4e1d91101cbe5bdf9223bf"
+  },
+  "roles": {
+    "protocol_author": "Opus-1 (Claude Opus 5.5, Anthropic)",
+    "independent_draft_reviewer": "GPT-6.2 Astra (OpenAI): draft1 FREEZE_AFTER_CHANGES (2 P0, 13 P1, 3 P2/P3); rev2 FREEZE_AFTER_CHANGES (6 P1); rev3 FREEZE_AFTER_CHANGES (1 P1 C01, 1 P2 C02), both applied verbatim in rev4",
+    "amended_text_reviewer": "GPT-6.2 Astra reviewed rev2 and rev3; rev4 = rev3 + Astra's verbatim C01/C02; rev5 = rev4 + one §1.3 sentence proposed for owner approval by GPT-6.2 Sol (S0-R2 S04)",
+    "s0_attachments_reviewer": "GPT-6.2 Sol (OpenAI): two rounds 21.11.2026; catalogue accepted byte-for-byte; all findings applied except S02, overruled by CEO (keep F3) with the disagreement published",
+    "engine_reviewer": "Sol (OpenAI), Astra if Sol unavailable",
+    "primary_implementer": "Hydrogen (Gemini 4)",
+    "independent_implementer": "Opus-1",
+    "h_custodian": "Opus-1 via unattended ingestion script reviewed by the engine reviewer",
+    "s0_signatory": "CEO"
+  },
+  "dispositions": {
+    "DISPOSITION-ASTRA.md": {
+      "sha256": "d73289a10368b930efef1f75bee57b2f1a1292f48777ca421bc85e6cf0a503b7",
+      "size_bytes": 10361
+    },
+    "DISPOSITION-SOL-S0.md": {
+      "sha256": "1a9333ac9372fd66b466d01d56a3abf84af6998813bc3e8759ad680bf7f321c7",
+      "size_bytes": 9499
+    }
+  },
+  "ceo_decisions": [
+    "F3 kept despite reviewer S02 disagreement (SOURCE-SPEC §3.3)",
+    "rev5 §1.3 rebalance timing: bars with close time <= t"
+  ],
+  "h_access_status": "H not downloaded, not opened. No S1 ingestion yet.",
+  "next": "S1: custodian ingestion script, reviewed by the engine reviewer before any download"
+}

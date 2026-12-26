@@ -1,0 +1,208 @@
+{
+  "schema": "mabuy.research.freeze.v1",
+  "study": "RESEARCH-1A",
+  "frozen_utc": "2026-12-07T14:02:50Z",
+  "frozen_by": "OPUS1",
+  "approved_by": "CEO in project chat 2026-12-07T14:00:31Z: \"Да\" (reply to the final RESEARCH-1A text after Sol review); earlier \"Окей\" to the rule (2026-12-07T12:21:25Z) and \"Да, отдавай\" to the Sol review (2026-12-07T12:50:59Z)",
+  "protocol": {
+    "file": "RESEARCH-1A.md",
+    "revision": "draft2",
+    "sha256": "4d1424abe9274d33bc1cf16f55dcabe796a1e237c3461b81ac1bec60ce92fce2",
+    "size_bytes": 23251
+  },
+  "reviewed_digests": {
+    "draft1": "8eec70f191aa8901deff8db9e1c2f1107faa454fbc0021d1284ba5a431d63eea",
+    "draft2": "4d1424abe9274d33bc1cf16f55dcabe796a1e237c3461b81ac1bec60ce92fce2"
+  },
+  "review": {
+    "reviewer": "Sol (GPT-6.2), engine reviewer of RESEARCH-1",
+    "verdict": "FREEZE_AFTER_CHANGES",
+    "card_inputs": {
+      "sha256": "8bc906d78fdac25346353230e114b437ab3d957515292786c6f9da42bc797bd0",
+      "size_bytes": 2696
+    },
+    "SOL-REVIEW-1A.md": {
+      "sha256": "8b8c421f80e333c1184aa8cef44eeb86bde680cb22fd2caf7a6899702409eb48",
+      "size_bytes": 17366
+    },
+    "SOL-HANDOFF-1A.json": {
+      "sha256": "82ef7f724088693b97ecb349fa1ba9d298b8a283b9ce687e30ac8ec7b3ef10c0",
+      "size_bytes": 8399
+    },
+    "disposition": {
+      "file": "DISPOSITION-SOL-1A.md",
+      "sha256": "f4d4bee89d5fac7203ee56d46b89235e689027345602dabf89488175cd9df883",
+      "size_bytes": 3796
+    },
+    "findings": {
+      "P1": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05"
+      ],
+      "P2": [
+        "M01",
+        "M02",
+        "M03"
+      ],
+      "not_adopted": []
+    },
+    "re_review": "none; verdict FREEZE_AFTER_CHANGES and Sol's replacement texts adopted (disposition)"
+  },
+  "a0_bindings": {
+    "parent_protocol": {
+      "file": "PROTOCOL.md",
+      "frozen_rev5_prefix_sha256": "3c0d3a91e6690ce03669231196513e3417ab2387d3d1f5d5e64491e72da86624",
+      "with_addendum1": {
+        "sha256": "b08aae782f69cee6390c4c6f2b5cf7447ee6a46196334eedb4eccc3c60d4a4bc",
+        "size_bytes": 31394
+      }
+    },
+    "parent_freeze": {
+      "file": "PROTOCOL.FREEZE.json",
+      "sha256": "747177b407f5623a610f75921386354d6dd06feabc577d9480bf628cba465e37",
+      "size_bytes": 3160
+    },
+    "catalogue": {
+      "file": "CATALOGUE.csv",
+      "sha256": "427490f2978da43f9b472521ec7dd809b45b9f2dfc209793abf06efbf8062a1c",
+      "size_bytes": 36624
+    },
+    "exposure": {
+      "file": "EXPOSURE.md",
+      "sha256": "5140f2d6afc842237d73c88d00d006c861dd7580e990b7308b94b855434fa950",
+      "size_bytes": 6987
+    },
+    "s1_receipt": {
+      "file": "S1-RECEIPT.md",
+      "sha256": "b5555195e459bd4413608c1d13d48ed253784ff7c2348fb55192dfd58e613c67",
+      "size_bytes": 2967
+    },
+    "s1_receipt_addendum": {
+      "file": "S1-RECEIPT-ADDENDUM-1.md",
+      "sha256": "049f301a17f06f48e60141edb384e7714c787a438c3f671a9272681d2c994d8c",
+      "size_bytes": 2710
+    },
+    "bootstrap": {
+      "INDEX-SPEC.json": {
+        "sha256": "970495e25ed36a4c6baf84a2fcb7270fca5bb82beb3181df05bb5b420ead28b0",
+        "size_bytes": 5464
+      },
+      "V-index.bin": {
+        "sha256": "8dbc4aee46e069b00be78333ed2bab209337c50cea400258485106c6d261415e",
+        "size_bytes": 2799972
+      },
+      "H-index.bin": {
+        "sha256": "c68916c12cd568989acd75e0df23d2c2076f1019dc043ae40d41b8973163b1c5",
+        "size_bytes": 4799952
+      }
+    },
+    "rev13": {
+      "freeze": {
+        "file": "S2-FREEZE-R13.json",
+        "sha256": "4ba1696040342ea48809930204661ef4c68113028bc106896632c6af2359036e",
+        "size_bytes": 40914
+      },
+      "bundle_sha256": "16bcbe88c2718f3389088311761be5e20bb1bedaf5aed633f2a0d5a5b2d343f9"
+    },
+    "s3a3_seal": {
+      "file": "RESEARCH-1-S3A3/handoff/S3A-SEAL.json",
+      "sha256": "1c5aa1a8f39bb66af825c218ddff972ef43f70656fb0a2f9ed82241ade8998b3"
+    },
+    "s3a3_selection_sha256": "f988db08669cb26d6cc18751ee6bfba5d2825fc0b6f44861bbabc2ef7fcfd168",
+    "parent_stage_close": {
+      "at": "2026-12-07T12:07:02Z",
+      "ledger_line": 23,
+      "line_sha256": "49306bdd975169a51facc6d75ea10a93d5acb25b5758adbda1de4a76b0e9471d"
+    },
+    "v_access_history": "ledger events 1-10 (S1, 2026-11-21): listing, download T+V(+H sealed), membership T and T+V, coverage T and V, bootstrap V and H indices; S1-RECEIPT: V membership 12x20 / 46 distinct, coverage counts. No S3b or other V scoring event in ledger (23 events). No V signals, trades or returns computed.",
+    "h_seal": {
+      "H-SEAL.json": {
+        "sha256": "90f4f795e7be2ac17d72a60ea60c5c135d9a080af65a9d958ea2d5e298d10806",
+        "size_bytes": 4359023
+      },
+      "ACCESS.log": {
+        "sha256": "e41977212cf5a255ffcb008f804e3c47d6487ca713defa75a458e9769a0e5226",
+        "size_bytes": 1334
+      },
+      "last_access_entry": "2026-11-21T19:07:31Z OFFSITE_COPY_VERIFIED (receipt only)"
+    }
+  },
+  "exploratory_recomputes": {
+    "folder": "research-1a-explore",
+    "files": {
+      "explore.err": {
+        "sha256": "66ace1ce25a2854831bdb3656ad5717b2d0d7cc9b1520648aa99b81fc483f7a8",
+        "size_bytes": 168
+      },
+      "explore.py": {
+        "sha256": "147ab68af5b48c6cf3a83d79c5ebe7716b218177f664b4f67da23f5ee9b1fc4c",
+        "size_bytes": 3703
+      },
+      "explore.txt": {
+        "sha256": "0419dafb8a97cf7f9a160ce6b0a182ff4d6abe48b5cc2148bb5ab90f605b8670",
+        "size_bytes": 3838
+      },
+      "flagshare.py": {
+        "sha256": "b37c8cc2cb96768287b68b0f7707675cf5167e4e5a827f67f58ca5d326df5c54",
+        "size_bytes": 1405
+      },
+      "flagshare17.out": {
+        "sha256": "20d29503ca8287b20045ed9841d8dbdc44296302b2cf53867ded29b87d79add0",
+        "size_bytes": 1296
+      },
+      "flagshare17.py": {
+        "sha256": "ac1f668b5b03273ffac504aa94aca6413b71a77643db8ea62739da3e90e757f0",
+        "size_bytes": 1401
+      },
+      "kinds.py": {
+        "sha256": "ba18450c71cc1aa3ef03cc491f2e71e99a0a9b0e16ee58dcc95e9517a2bddc7f",
+        "size_bytes": 669
+      },
+      "rule1a.out": {
+        "sha256": "27b4ff64d2b5cd6ecaeba7a318211249d48f922a69df2b25031edd1deccac9de",
+        "size_bytes": 1359
+      },
+      "rule1a.py": {
+        "sha256": "bc7704ddb708c8552c2fc865a91a7913513ce6a48ef722ed9b11a8250f688ea5",
+        "size_bytes": 2887
+      },
+      "v265.py": {
+        "sha256": "2be4ec46f3e4e6f721f7b6d91aead44ef6074df63ea63ccd75fb8ff8bcc17324",
+        "size_bytes": 4465
+      },
+      "v265m.py": {
+        "sha256": "e7d65721eaaf38a7e09d9e1cad9503bbcf24bef464f538e4ab0b9012f305fe5e",
+        "size_bytes": 594
+      }
+    },
+    "registered_before_launch": false,
+    "note": "late registration appended to ledger at A0 (RESEARCH-1A §2.3, Sol B04)"
+  },
+  "expected_t_shortlist": [
+    265,
+    250,
+    252,
+    267,
+    262,
+    277,
+    264,
+    244,
+    217,
+    271,
+    247,
+    220,
+    249,
+    223,
+    266,
+    251,
+    274
+  ],
+  "ledger_root_run_id": "af0c4afa-2e40-41d0-afc0-b2a2fa89675d",
+  "pending_attestations": [
+    "A1: rev14 bundle, environment, acceptance, output contract",
+    "A1: reviewed T reference script and frozen T reference"
+  ]
+}

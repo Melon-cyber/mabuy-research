@@ -1,0 +1,117 @@
+{
+ "ceo": {
+  "decisions_2026-12-12T08:32:55Z": {
+   "D1": "да",
+   "D2": "да",
+   "D3": "Давай лучше ослабим, лучше хоть какой-то результат, чем снова неопределенно."
+  },
+  "freeze": "«Да, …» [removed in the public copy: rest of a private chat message] 2026-12-12T09:49:20Z; paper bot: «Ладно, подождем.» 2026-12-12T09:50:36Z",
+  "paper_bot_267": "sealed log (trades, P&L) stays closed until the P result is released; any earlier reveal is recorded in REVEAL.log and disclosed in S5 and the caveat; Opus-1 and Astra do not see it; service counters stay visible",
+  "reviewer_change": "Astra replaces Sol as reviewer (CEO 2026-12-12)"
+ },
+ "decision": "DECISIONS #154",
+ "frozen_at": "2026-12-12T09:51:28Z",
+ "p_custody": {
+  "collection_ledger_sha256": "94df55e303350af9abf55e7c3330fde26ead81eb093ad0877833ecde834b4407",
+  "collectors": {
+   "p_collect.py": "6ae62d228f01081014ded3162632fa4bc46099e2a18ce12cef5482905403ad80",
+   "p_collect_v2.py": "99301a805eefbc3d2606273a34316b4fc966dbba600a3f1f88bd293246466974",
+   "p_collect_v3.py": "df529f7d2bc77999af4fbae21c02877fd1a52d4590c5b347c5246778a7f3cc0e",
+   "p_collect_v4.py": "676f20173334feaecdb9e55fff4a66886551197acc6ebfef56de7a982e30cd7d",
+   "p_collect_v5.py": "928e4232c6ec044771fd2018b495b72385d5c203eb8aa8e29067d5931ff8ae22",
+   "p_collect_v6.py": "b1559cd9a6b72b01e5c3aa545644fcf471ff5bef2f438ce013869050484eb4fb",
+   "p_collect_v7.py": "756e6c77551c56d98ee4967389301f5fd9e46c5b80b2c9a55c8670e1495a0ae4",
+   "p_collect_v8.py": "49c0c5e8dbcc048e137552bb550ff89eea7dabdbdc5676e89fc970106b94ce79"
+  },
+  "current_generation": {
+   "committed_sha256": "58d236d5d8589baa8077720c25680be891c2f9947b24c45a029cc777cffd2de8",
+   "generation": 1,
+   "local_verify_sha256": "8db12e3e2d10fb0593404404619b41d2910e6ee881b40936ee128f4223b9202c",
+   "run_id": "1925b544-d2e3-4884-beb0-ea021789558a",
+   "sealed": 402,
+   "status_sha256": "c6513317e0d89dcb8cd277accd4833c8f750a9e0bb9b4ac95c5ec06ca159d4af",
+   "terminal_status": "OK"
+  },
+  "in_use": {
+   "collector": "tools/p_collect_v8.py",
+   "switch": {
+    "tools/switch_task_v8.ps1": "23ab703c86e7c1a9b361b2862f93b1d4659e991c1d32b89a4946af65ef61410f"
+   },
+   "test_roots": {
+    "tools/make_switch_test_root_v8.py": "cc0f45646fdced2610396018426e08aa7dbf3aac0567870d89e74c141868ef74"
+   },
+   "verifier": {
+    "tools/verify_receipts_v4.py": "6c811d9b8563d8143b0c74f8893179e1d9bfa5f0a0182f2f0719bd33308f9278"
+   }
+  },
+  "registration": {
+   "COLLECTION-REGISTRATION.md": "e2bcc7c80428629f755d424c7099b5775a96281bb6641b7cab7b9cf16adf3852"
+  },
+  "task": {
+   "action": "p_collect_v8.py collect",
+   "name": "MaBuy RESEARCH-1B P Collect",
+   "state": "Ready",
+   "switched": "2026-12-11 (CEO «Конечно» 18:38:02Z)"
+  },
+  "v1_inventories": {
+   "P-LISTING-SEALED.json": "b4b6aec22bdfdc9a7cacf088c616b080d2e16452502701ba8e58bc71cea1f37e",
+   "P-PROBLEMS.json": "b8dae411746c1b7cbc3051b01762ef6bbcada2026c68e18e7eb410c95bc23f09",
+   "P-SEAL.json": "8dbed1efc79f4bb0b2c9f51975e32705e1121ba09b444cbbf2778a8428f736b9"
+  }
+ },
+ "p_index": {
+  "bootstrap/P-INDEX-SPEC.json": "39c093f69d7f49687f78bab55b8b0ebc8254bf30e8755131968235d8748fe1a1",
+  "bootstrap/P-index.bin": "17e7a03c8397b3ae4a25bd29e4a1284d2c37f666bee24ecf094e0e7fd83116bd",
+  "control": "V and H indices regenerated bit-for-bit (accepted by Sol R2)",
+  "tools/make_p_index.py": "b4c64a8d6d2e9d4dfd895c0d6ccb654604cd9a268775776d98a4a81be2b7f0af"
+ },
+ "parent": {
+  "closure": "DECISIONS #153",
+  "ledger": "RESEARCH-1/ledger.jsonl",
+  "ledger_digest_at_closure": "46bed145bd717c6f095fbdf66066a63cef188f888d7ead0d54f9ab4843c1fd36",
+  "stage_close_line": 95,
+  "stage_close_line_sha256": "07e4c868d29f7677e4052ec92bf6ad8af0054b968e26ca3ad67ea3de506f65cd",
+  "study": "RESEARCH-1A"
+ },
+ "protocol": {
+  "draft": 11,
+  "path": "RESEARCH-1B/RESEARCH-1B.md",
+  "sha256": "9f944b270872dd6f457717e80a0d73a7a53062d723bf6b6efcb8ac2edc7b1ea2"
+ },
+ "recorded_by": "Opus-1",
+ "reviews": {
+  "astra_1b": {
+   "ASTRA-REVIEW-1B-R2.md": "efbcb1a637ab6269cf0b56fd7cdc0edac87afc446be8742089fee8f83b2fdc3c",
+   "ASTRA-REVIEW-1B-R3.md": "6a391e924729f3d8ad56016ff6fd8cd7b8451ee940562049cb677b3720987309",
+   "ASTRA-REVIEW-1B.md": "e0958875dbac44ea3f328d4a031b0ca8e3af5669862d450dd76678be03c66829"
+  },
+  "astra_1b_dispositions": {
+   "DISPOSITION-ASTRA-1B-R2.md": "cd417950fed66f273a86dd0922cb49b0cbc2b581a1fe8bbe55a098d2968bec27",
+   "DISPOSITION-ASTRA-1B.md": "a723905f51071ed7c63ddda029bfc9204772a8bf4b804e62ff798bab46a5319c"
+  },
+  "sol_1b": {
+   "SOL-REVIEW-1B-R2.md": "ee42fb753cbf33ed1447712b359fe9343fe9698068d2996b401ca0cb9f6d6d54",
+   "SOL-REVIEW-1B-R3.md": "e24e353fa2be55f3d7f839186465d00301cd9c8140a6443a7ecd94b4924effd5",
+   "SOL-REVIEW-1B-R4.md": "24e058b3619363fffe9b5608411557f0b1c5922b025209a087c36c0a3ed196fd",
+   "SOL-REVIEW-1B-R5.md": "c8ce42a5e51ba8cad73b935eb88f51c5ab9cfd3ddaf2cf577571cf046df50e11",
+   "SOL-REVIEW-1B-R6.md": "1527382030f449e98db9dca61a2558ef540168dee1f2aa5eb1ab9fab1d296133",
+   "SOL-REVIEW-1B-R7.md": "333f38d18937e225d81eb1d3651aeb467022e29c250a942c0ff79d76e1f10519",
+   "SOL-REVIEW-1B-R8.md": "7fb42358b9e156cec18a816a8f93d438866828f51058a71bdf75f2e5b19a3481",
+   "SOL-REVIEW-1B.md": "9de41755bb98c7f28557009dc629796e3b3d24709d7b59fa90153d7ff3712964"
+  },
+  "sol_1b_dispositions": {
+   "DISPOSITION-SOL-1B-R2.md": "582ac3b2aa70cd43b997634b7b05198a6f05fe3a257549f44635b277994983e4",
+   "DISPOSITION-SOL-1B-R3.md": "46f741896861735c38c2525621a7ac6fbd39d5b89c4f8d16d303e56d4f2ceca0",
+   "DISPOSITION-SOL-1B-R4.md": "6649c703e0214647b4d046e4d085bd25c80e2e58b492b1a9bcfc28c6e730974b",
+   "DISPOSITION-SOL-1B-R5.md": "dccefc5a407b6e277fd9a1a003e18695bcf4e884b735836e867c90dfafbb643f",
+   "DISPOSITION-SOL-1B-R6.md": "2019646e7cd3b6e7b523e853b82f1836bd31a13d93eae2580fde8cf4a623e3b9",
+   "DISPOSITION-SOL-1B-R7.md": "8d6f8016bb48876ff6267699a7c3d92b102ad5b498c7dc7b1224d2327481c5dd",
+   "DISPOSITION-SOL-1B.md": "dd33e23d21b2636b4e635d4a03920670cf67934ebfd5464514d31b9fea729a28"
+  },
+  "verdicts": {
+   "Astra B0 R3 (draft 11)": "FREEZE",
+   "Sol R8 (custody)": "FREEZE"
+  }
+ },
+ "study": "RESEARCH-1B"
+}
